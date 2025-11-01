@@ -1,6 +1,10 @@
 # r-fabric
 
-A TypeScript utility library
+A Type-Safe Clean Architecture Builder
+“Weaving structure into logic.”
+
+r-fabric brings structure, boundaries, and flow to your TypeScript applications.
+It enforces Clean Architecture by design — not by convention.
 
 ## 🎯 Key Features
 
