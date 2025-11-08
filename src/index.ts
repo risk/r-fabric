@@ -4,6 +4,5 @@
  * https://github.com/risk/r-fabric
  */
 
-export const hello = (name: string): string => {
-  return `Hello, ${name}!`
-}
+export * from './fabricator/ca/caFabricator'
+export * from './fabricator/ca/caFabricatorTypes'
